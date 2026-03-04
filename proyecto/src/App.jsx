@@ -26,7 +26,7 @@ function App() {
     }}
 >
           <div className="producto"  style={{ textAlign: 'center', width: '180px' }}>
->
+
             <img src="https://cdn.pixabay.com/photo/2018/07/11/02/14/apples-3530109_1280.jpg" alt="Manzanas frescas" 
             style={{ width: '300px', height: 'auto' }} 
               />
